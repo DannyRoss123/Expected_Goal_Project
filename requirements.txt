@@ -1,0 +1,11 @@
+statsbombpy
+mplsoccer
+xgboost
+scikit-learn
+streamlit
+streamlit-plotly-events
+plotly
+pandas
+numpy
+matplotlib
+joblib
